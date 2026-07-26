@@ -1,0 +1,10 @@
+{
+  "name": "Kyro",
+  "description": "An elegant rhythm-action game. Slash stars using hand gestures tracked via your camera, or using your mouse or touch controls.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
