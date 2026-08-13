@@ -1,5 +1,6 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { Canvas } from '@react-three/fiber';
+import { Analytics } from '@vercel/analytics/react';
 import { useMediaPipe } from './hooks/useMediaPipe';
 import RacingScene from './components/RacingScene';
 import WebcamPreview from './components/WebcamPreview';
@@ -144,6 +145,7 @@ export default function App() {
           </div>
         )}
       </div>
+      <Analytics />
     </div>
   );
 }
